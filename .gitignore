@@ -1,0 +1,39 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.swp
+*.DS_Store
+appsettings.Development.json
+*.pfx
+
+## NuGet
+*.nupkg
+packages/
+project.lock.json
+
+## EF Core migrations (keep folder, ignore snapshots if preferred)
+# **/Migrations/
+
+## Angular
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/.env
+
+## Docker
+.dockerignore
+
+## Rider / VS Code
+.idea/
+.vscode/settings.json
+
+## Test results
+TestResults/
+coverage/
+
+## Secrets
+*.env
+secrets/
